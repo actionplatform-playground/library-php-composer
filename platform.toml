@@ -1,0 +1,18 @@
+[project]
+name = "library-php-composer"
+type = "library"
+stack = "php"
+template = "composer"
+ci = "github"
+language = "php"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/library-php-composer"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
